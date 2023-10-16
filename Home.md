@@ -3,4 +3,12 @@ Official wiki for the (SET NAVN PÅ APP) mobile app. (SET NAVN PÅ APP) is a sto
 
 ## Members
 
+* Sander Sørnes Knutsen
+* Ole Kristian Dvergsdal
+* Håvard Hetland Vestbø
+* Sebastian Nilsen
+
 ## Table of contents
+1. Design Guidelines
+2. Wireframes
+3. UML Diagrams
