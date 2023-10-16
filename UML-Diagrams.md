@@ -4,4 +4,4 @@
 
 ## Class diagram
 
-##Domain diagram
+## Domain diagram
