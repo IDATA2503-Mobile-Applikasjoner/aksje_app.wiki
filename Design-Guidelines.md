@@ -41,3 +41,5 @@ The app is a serious app, so it is used a seroius theme. It should be profession
 
 ## Shadows
 * No shadows are used.
+
+## Icons and Images
