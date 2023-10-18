@@ -15,7 +15,8 @@ https://www.figma.com/file/zGTNAKuNwVw9gmBeoUhf0P/First-iteration?type=design&no
 
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/3070e85f-e9e9-4a99-a811-d38938b5fed4)
 
-![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/12f5edd0-3530-4948-9eb1-5062237c5e84)
+<img width="456" alt="Skjermbilde 2023-10-18 kl  16 38 53" src="https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/101704813/ab85e2fd-bd48-4029-942a-ce08983734a1">
+
 
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/c32075b9-841d-43cc-bad9-49846974c8c9)
 
