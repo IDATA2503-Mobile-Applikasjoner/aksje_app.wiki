@@ -10,7 +10,8 @@ https://www.figma.com/file/zGTNAKuNwVw9gmBeoUhf0P/First-iteration?type=design&no
 
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/a9259e84-ffec-4faa-bef9-5e6058d75da8)
 
-![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/ae27d4fc-0edc-415b-b8d7-e019ad9762e9)
+<img width="456" alt="Skjermbilde 2023-10-18 kl  16 32 13" src="https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/101704813/c597ac8b-e1b9-4ece-a337-416cfd969d52">
+
 
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/3070e85f-e9e9-4a99-a811-d38938b5fed4)
 
@@ -18,7 +19,8 @@ https://www.figma.com/file/zGTNAKuNwVw9gmBeoUhf0P/First-iteration?type=design&no
 
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/c32075b9-841d-43cc-bad9-49846974c8c9)
 
-![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/8f96401e-6b0e-4983-8784-af8b81b179b7)
+<img width="456" alt="Skjermbilde 2023-10-18 kl  16 32 25" src="https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/101704813/8291fd32-cacd-486d-90bc-7a48ae3b868e">
+
 
 
 ## Second iteration
