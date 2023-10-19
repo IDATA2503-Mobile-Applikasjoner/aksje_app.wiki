@@ -12,3 +12,4 @@ Official wiki for the (SET NAVN PÅ APP) mobile app. (SET NAVN PÅ APP) is a sto
 1. Design Guidelines
 2. Wireframes
 3. UML Diagrams
+4. Documentation
