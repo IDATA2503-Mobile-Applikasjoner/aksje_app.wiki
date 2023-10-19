@@ -10,3 +10,4 @@
 
 
 ## Domain diagram
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/a5be90d3-337f-48cc-bbb9-aff28eb05753)
