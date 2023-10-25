@@ -6,7 +6,7 @@
 
 | Date | 12.10.2023 - 26.10.2023 |
 |------|------------|
-| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Attendees | Håvard Hetland Vestbø , Ole Kristian Dvergsdal, Sander Knutsen, Sebastian Nilsen |
 | Topics | Planning |
 
 ### Discussion
@@ -19,8 +19,8 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-| Wirframes, discusion | Håvard Vestbø | 19.10.2023 |
-| Wirframes, discusion | Ole-Kristian Dvergsdal | 19.10.2023 |
+| Wirframes, discusion | Håvard Hetland Vestbø | 19.10.2023 |
+| Wirframes, discusion | Ole Kristian Dvergsdal | 19.10.2023 |
 | Wirframes, discusion | Sander Knutsen | 19.10.2023 |
 | Wirframes, discusion | Sebastian Nilsen | 19.10.2023 |
 
@@ -45,7 +45,7 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-| Front-end skelton | Håvard Vestbø | 19.10.2023 |
-| Dataabse | Ole-Kristian Dvergsdal | 19.10.2023 |
+| Front-end skelton | Håvard Hetland Vestbø | 19.10.2023 |
+| Dataabse | Ole Kristian Dvergsdal | 19.10.2023 |
 | Front-end skelton | Sander Knutsen | 19.10.2023 |
 | API | Sebastian Nilsen | 19.10.2023 |
