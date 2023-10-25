@@ -50,6 +50,10 @@
 | Front-end skelton | Sander Knutsen | 19.10.2023 |
 | API | Sebastian Nilsen | 19.10.2023 |
 
+### Issue Board
+![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/1e4ce26a-164e-4f7f-9c24-3e2ea9867854)
+![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/1e6fd5fd-9546-43f8-a8f5-afae419e840f)
+![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/66fdfd92-d30d-4601-bef3-d79f725d886f)
 
 ## Sprint 3
 
