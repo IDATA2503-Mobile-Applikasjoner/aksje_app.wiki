@@ -1,6 +1,49 @@
 # Documentation
 
-## Sprints
+# Sprints
 
-### Sprint 1
+## Sprint 1
+
 ![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/f0b69128-0b85-470b-9973-3e56b45259be)
+
+| Date | 12.10.2023 - 26.10.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | Planning |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+| Got the basic idea and design in place |  | |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+| Wirframes, discusion | Håvard Vestbø | 19.10.2023 |
+| Wirframes, discusion | Ole-Kristian Dvergsdal | 19.10.2023 |
+| Wirframes, discusion | Sander Knutsen | 19.10.2023 |
+| Wirframes, discusion | Sebastian Nilsen | 19.10.2023 |
+
+## Sprint 2
+
+| Date | 19.10.2023 - 26.10.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | API, database, Front-end skeleton |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+| Project set up and ready for development, both back-end and front-end |  | |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+| Front-end skelton | Håvard Vestbø | 19.10.2023 |
+| Dataabse | Ole-Kristian Dvergsdal | 19.10.2023 |
+| Front-end skelton | Sander Knutsen | 19.10.2023 |
+| API | Sebastian Nilsen | 19.10.2023 |
