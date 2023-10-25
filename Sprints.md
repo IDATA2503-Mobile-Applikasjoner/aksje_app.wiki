@@ -1,5 +1,3 @@
-# Documentation
-
 # Sprints
 
 ## Sprint 1
