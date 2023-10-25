@@ -49,3 +49,26 @@
 | Dataabse | Ole Kristian Dvergsdal | 19.10.2023 |
 | Front-end skelton | Sander Knutsen | 19.10.2023 |
 | API | Sebastian Nilsen | 19.10.2023 |
+
+
+## Sprint 3
+
+| Date | 26.10.2023 - 02.11.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics |  |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+|  |  | |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+|  | Håvard Hetland Vestbø | 19.10.2023 |
+|  | Ole Kristian Dvergsdal | 19.10.2023 |
+|  | Sander Knutsen | 19.10.2023 |
+|  | Sebastian Nilsen | 19.10.2023 |
