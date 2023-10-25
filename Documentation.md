@@ -4,8 +4,6 @@
 
 ## Sprint 1
 
-![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/f0b69128-0b85-470b-9973-3e56b45259be)
-
 | Date | 12.10.2023 - 26.10.2023 |
 |------|------------|
 | Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
@@ -25,6 +23,10 @@
 | Wirframes, discusion | Ole-Kristian Dvergsdal | 19.10.2023 |
 | Wirframes, discusion | Sander Knutsen | 19.10.2023 |
 | Wirframes, discusion | Sebastian Nilsen | 19.10.2023 |
+
+### Issue Board
+
+![bilde](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/f0b69128-0b85-470b-9973-3e56b45259be)
 
 ## Sprint 2
 
