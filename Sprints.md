@@ -58,13 +58,37 @@
 | Date | 26.10.2023 - 02.11.2023 |
 |------|------------|
 | Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
-| Topics |  |
+| Topics | Connect back-end to front-end |
 
 ### Discussion
 
 | What went well? | What did not go so well? | What will we do differently? |
 |------------------|-------------------------|-------------------------------|
-|  |  | |
+| We met all of our goals for the sprint. | Different IP addresses for IOS calls and Android calls. |  |
+| Good communication between the team. | One variable created multiple widgets. |  |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+| Adapt the front-end to revive data from the database. | Håvard Hetland Vestbø | 02.11.2023 |
+| Fetch data in front-end | Ole Kristian Dvergsdal | 02.11.2023 |
+| Database, to the cloud | Sander Knutsen | 02.11.2023 |
+| Back-end | Sebastian Nilsen | 02.11.2023 |
+
+
+## Sprint 4
+
+| Date | 02.11.2023 - 09.11.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | Connect back-end to front-end |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+|  | Different IP addresses for IOS calls and Android calls |  |
 
 ### Action items
 
