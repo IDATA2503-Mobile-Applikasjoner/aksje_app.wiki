@@ -77,6 +77,13 @@
 | Back-end | Sebastian Nilsen | 02.11.2023 |
 
 
+### Issueboard
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/8c919b0b-9e95-4631-9858-a599041555de)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/343adadd-477f-432e-872a-6916d47edb70)
+
+
+
+
 ## Sprint 4
 
 | Date | 02.11.2023 - 09.11.2023 |
