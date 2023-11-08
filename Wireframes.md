@@ -25,5 +25,13 @@ https://www.figma.com/file/zGTNAKuNwVw9gmBeoUhf0P/First-iteration?type=design&no
 
 
 ## Second iteration
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/5867e991-14d5-40c3-9874-be7cce3299e7)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/3ad8524b-d9e3-4c42-a590-622c53715e9f)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/92d473ad-137c-44d9-bea5-cc680ae75c9a)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/de9283b6-e486-4fcf-8cba-d8ecc0fc5c43)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/a1c5bf18-ac44-4879-8990-5fb23dcb5523)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/cf037116-a8bf-412f-8bfe-7282720d536f)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/23cefc9f-4771-4af4-af57-e43b53cf2d29)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/ef9f4bc7-a44b-424a-91d8-79754b5fbd71)
 
 ## Third iteration
