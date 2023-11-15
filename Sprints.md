@@ -64,7 +64,7 @@
 
 | What went well? | What did not go so well? | What will we do differently? |
 |------------------|-------------------------|-------------------------------|
-| We met all of our goals for the sprint. | Different IP addresses for IOS calls and Android calls. |  |
+| We met all of our goals for the sprint. | Different IP addresses for API calls on IOS and Android. |  |
 | Good communication between the team. | One variable created multiple widgets. |  |
 
 ### Action items
@@ -89,41 +89,52 @@
 | Date | 02.11.2023 - 09.11.2023 |
 |------|------------|
 | Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
-| Topics | Connect back-end to front-end |
+| Topics | All fundamental functions |
 
 ### Discussion
 
 | What went well? | What did not go so well? | What will we do differently? |
 |------------------|-------------------------|-------------------------------|
-|  | Different IP addresses for IOS calls and Android calls |  |
+| All fundamental functions implemented. |  |  |
 
 ### Action items
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-|  | Håvard Hetland Vestbø | 09.11.2023 |
-|  | Ole Kristian Dvergsdal | 09.11.2023 |
-|  | Sander Knutsen | 09.11.2023 |
-|  | Sebastian Nilsen | 09.11.2023 |
+| User owns stocks, stock cards. | Håvard Hetland Vestbø | 09.11.2023 |
+| Add stock to list. | Ole Kristian Dvergsdal | 09.11.2023 |
+| Buy and sell stock. | Sander Knutsen | 09.11.2023 |
+| Filter stocks by high/low value, biggest earner, biggest loss | Sebastian Nilsen | 09.11.2023 |
+
+### Issueboard
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/c3220bda-7f07-4f5e-98bb-d0c18057ca6d)
+
 
 ## Sprint 5
 
 | Date | 09.11.2023 - 16.11.2023 |
 |------|------------|
 | Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
-| Topics | Graphs,  |
+| Topics | Design, server |
 
 ### Discussion
 
 | What went well? | What did not go so well? | What will we do differently? |
 |------------------|-------------------------|-------------------------------|
-|  |  |  |
+| Server up and running. | Had to change server due to payment. Rituka provided a server at NTNU thankfully. |  |
 
 ### Action items
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-|  | Håvard Hetland Vestbø | 16.11.2023 |
-|  | Ole Kristian Dvergsdal | 16.11.2023 |
-|  | Sander Knutsen | 16.11.2023 |
-|  | Sebastian Nilsen | 16.11.2023 |
+| New user info page. Overall design text, colors, placement, etc. | Håvard Hetland Vestbø | 16.11.2023 |
+| Graphs for stock and users total development | Ole Kristian Dvergsdal | 16.11.2023 |
+| Database to server. | Sander Knutsen | 16.11.2023 |
+| Overall design: text, colors, placement, etc. | Sebastian Nilsen | 16.11.2023 |
+
+### Issueboard
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/bbfb321a-488a-41d7-9406-a64d6761d26c)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/a0c2ed10-bab9-41e3-8da7-e4c2218c48ea)
+
