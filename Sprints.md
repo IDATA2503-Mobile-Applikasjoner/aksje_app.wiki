@@ -43,9 +43,9 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-| Front-end skelton | Håvard Hetland Vestbø | 19.10.2023 |
+| Front-end skeleton | Håvard Hetland Vestbø | 19.10.2023 |
 | Dataabse | Ole Kristian Dvergsdal | 19.10.2023 |
-| Front-end skelton | Sander Knutsen | 19.10.2023 |
+| Front-end skeleton | Sander Knutsen | 19.10.2023 |
 | API | Sebastian Nilsen | 19.10.2023 |
 
 ### Issue Board
