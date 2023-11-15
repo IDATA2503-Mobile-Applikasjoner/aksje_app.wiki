@@ -2,7 +2,7 @@
 
 ## Sprint 1
 
-| Date | 12.10.2023 - 26.10.2023 |
+| Date | 12.10.2023 - 19.10.2023 |
 |------|------------|
 | Attendees | Håvard Hetland Vestbø , Ole Kristian Dvergsdal, Sander Knutsen, Sebastian Nilsen |
 | Topics | Planning |
@@ -101,7 +101,29 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-|  | Håvard Hetland Vestbø | 19.10.2023 |
-|  | Ole Kristian Dvergsdal | 19.10.2023 |
-|  | Sander Knutsen | 19.10.2023 |
-|  | Sebastian Nilsen | 19.10.2023 |
+|  | Håvard Hetland Vestbø | 09.11.2023 |
+|  | Ole Kristian Dvergsdal | 09.11.2023 |
+|  | Sander Knutsen | 09.11.2023 |
+|  | Sebastian Nilsen | 09.11.2023 |
+
+## Sprint 5
+
+| Date | 09.11.2023 - 16.11.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | Graphs,  |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+|  |  |  |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+|  | Håvard Hetland Vestbø | 16.11.2023 |
+|  | Ole Kristian Dvergsdal | 16.11.2023 |
+|  | Sander Knutsen | 16.11.2023 |
+|  | Sebastian Nilsen | 16.11.2023 |
