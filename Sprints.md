@@ -136,5 +136,7 @@
 ### Issueboard
 
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/bbfb321a-488a-41d7-9406-a64d6761d26c)
-![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/a0c2ed10-bab9-41e3-8da7-e4c2218c48ea)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/0d256e7e-9ced-40c9-b660-9e182f5b2a62)
+
+
 
