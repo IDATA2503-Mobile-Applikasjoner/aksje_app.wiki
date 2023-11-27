@@ -162,10 +162,10 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-|  | Håvard Hetland Vestbø | 23.11.2023 |
-|  | Ole Kristian Dvergsdal | 23.11.2023 |
-|  | Sander Knutsen | 23.11.2023 |
-|  | Sebastian Nilsen | 23.11.2023 |
+| Locate bugs, user feedaback | Håvard Hetland Vestbø | 23.11.2023 |
+| Api calls to server, user feedback | Ole Kristian Dvergsdal | 23.11.2023 |
+| Locate bugs, user feeback | Sander Knutsen | 23.11.2023 |
+| Locagte bugs, user feedback | Sebastian Nilsen | 23.11.2023 |
 
 ### Issueboard
 
@@ -180,7 +180,7 @@
 
 | What went well? | What did not go so well? | What will we do differently? |
 |------------------|-------------------------|-------------------------------|
-|  |  |  |
+| Happy with the final product. | Always more to do in the final days before delivery than expected. | Could be even more prepared before the final sprint.  |
 
 ### Action items
 
