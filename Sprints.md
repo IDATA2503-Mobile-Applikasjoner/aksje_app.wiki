@@ -145,5 +145,51 @@
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/bbfb321a-488a-41d7-9406-a64d6761d26c)
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/0d256e7e-9ced-40c9-b660-9e182f5b2a62)
 
+## Sprint 6
 
+| Date | 16.11.2023 - 23.11.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | Fix bugs and improve the code, user tests |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+| We do feel we are in rout to make a complete and good application in due time. | This week was very focused on different courses. | Might be better to work more paralleled with other courses |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+|  | Håvard Hetland Vestbø | 23.11.2023 |
+|  | Ole Kristian Dvergsdal | 23.11.2023 |
+|  | Sander Knutsen | 23.11.2023 |
+|  | Sebastian Nilsen | 23.11.2023 |
+
+### Issueboard
+
+## Sprint 7
+
+| Date | 23.11.2023 - 30.11.2023 |
+|------|------------|
+| Attendees | Sebastian Nilsen, Sander Knutsen, Ole Kristian Dvergsdal, Håvard Hetland Vestbø |
+| Topics | Finalize application, documentation |
+
+### Discussion
+
+| What went well? | What did not go so well? | What will we do differently? |
+|------------------|-------------------------|-------------------------------|
+|  |  |  |
+
+### Action items
+
+| Action item | Person responsible | Due date |
+|--------------|-------------------|----------|
+| Fix design: overflow, dark mode, esthetics; documentation | Håvard Hetland Vestbø | 23.11.2023 |
+| Fix and improve existing functionality | Ole Kristian Dvergsdal | 23.11.2023 |
+| Improve chart graph, documentation | Sander Knutsen | 23.11.2023 |
+| Candlestick graph, documentation | Sebastian Nilsen | 23.11.2023 |
+
+### Issueboard
 
