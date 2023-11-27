@@ -29,17 +29,19 @@ The app is a serious app, so it is used a seroius theme. It should be profession
 
 * kDarkColorScheme (Dark mode) 
   - RGB (255, 0, 0, 0)
+  - userMatirial3 is turned false.
 
-
-* Text: 
-  - White and black.
-  - Light and dark mode.
+* Buttons
+  - Main buttons: RGB 255, 79, 117, 205 (Light blue)
+  - Secondary buttons: Gray
+  - Buy Button: RGB 255, 79, 117, 205 (Light blue)
+  - Sell Button: RGB 255, 185, 56, 47 (Red)
 
 * Outher
-  - Green for positiv numbers.
-  - Read for negativ numbers.
-  - Blue for buttons.
-  - Gray for lines.
+  - Warning: Red
+  - Info: Green
+  - Positive numbers: Green
+  - Negativ numbers: RGB 255, 185, 56, 47 (Red)
 
 
 ## Border Rounding
