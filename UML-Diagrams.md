@@ -11,3 +11,7 @@
 
 ## Domain diagram
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/a5be90d3-337f-48cc-bbb9-aff28eb05753)
+
+## Class Diagram Back-End
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/f6b4ff68-607b-4a11-84b2-23a52d9db4c9)
+
