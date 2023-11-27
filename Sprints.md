@@ -6,6 +6,8 @@
 3. [Sprint 3: Connecting Back-end to Front-end](#sprint-3)
 4. [Sprint 4: Implementing Fundamental Functions](#sprint-4)
 5. [Sprint 5: Design and Server Setup](#sprint-5)
+6. [Sprint 6: Bug Fixes and User Tests](#sprint-6)
+7. [Sprint 7: Finalization and Documentation](#sprint-7)
 
 ## Sprint 1
 
