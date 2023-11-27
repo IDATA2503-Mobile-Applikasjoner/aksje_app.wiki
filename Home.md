@@ -9,7 +9,7 @@ Official wiki for the (SET NAVN PÅ APP) mobile app. (SET NAVN PÅ APP) is a sto
 * Sebastian Nilsen
 
 ## Table of contents
-1. Design Guidelines
+1. [https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Design-Guidelines](Design Guidelines)
 2. Sprints
 3. UML Diagrams
 4. User Guide
