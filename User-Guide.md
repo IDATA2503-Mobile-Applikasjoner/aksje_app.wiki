@@ -1,0 +1,1 @@
+# Guide for how the app works.
