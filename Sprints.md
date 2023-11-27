@@ -1,5 +1,12 @@
 # Sprints
 
+## Table of Contents
+1. [Sprint 1: Initial Planning and Design](#sprint-1)
+2. [Sprint 2: API, Database, and Front-end Skeleton](#sprint-2)
+3. [Sprint 3: Connecting Back-end to Front-end](#sprint-3)
+4. [Sprint 4: Implementing Fundamental Functions](#sprint-4)
+5. [Sprint 5: Design and Server Setup](#sprint-5)
+
 ## Sprint 1
 
 | Date | 12.10.2023 - 19.10.2023 |
