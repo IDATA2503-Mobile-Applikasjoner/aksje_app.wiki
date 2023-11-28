@@ -3,6 +3,10 @@
 ## Before Use.
 * The Database and back-end services are on a school server. This means for the app to work you need to be connected to the school network.
 * We have seen some uncinsisteies with the emulators. Some rare times the emulator dosent look like it wokrs. If this happend, restart the emulator and try again.
+* The app have a light and dark mode. You can do it on IOS and Android
+  - Turn it on and off for IOS you can click on "shift + command+ a"
+  - Turn it on and off for Android you need to go to setings --> display and turn on the dark mode on the emulator.
+  - If you do this when you are allredy started the app, the will restart itself.
 * When it comes you your development graf on the invetory page, it might not show right away if you have created a new user. This is becaus you just created a user and the data that are needed for the graf only update every 10 minutts. It will take som time before the graf shows.
 * To see the graf right away, we have created a test user that allredy have som data stored.
   - Email: 
@@ -15,7 +19,7 @@ First you come to the login page
 
 Here you can log in using email. You can also create a new account by clicking on the Create account button.
 Here you come to the sign up page. To create a account you need to use a email format. Meening that you most use the email format, eksample ole@gmail.com
-You also need to use a password that is 8 digits, one in CAP and one number.
+You also need to use a password that is 8 digits, one in CAP and one number. If you dont have this a pop up will show with what you have wrong.
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/471d5d12-31ca-4ebf-bced-6de69074788c)
 
 Afther you have created a new account, it shows you the information pages of what you can do on this app. You can skip it by pressing at the skip button at the left side. On the right side you can press the next button until you come to log in button. Click on this button will take you to the login page. Now you can log in.
@@ -24,3 +28,14 @@ Afther you have created a new account, it shows you the information pages of wha
 
 ## Main Page
 The main page is where you can use the navigation bar to navigate the app. The first page it lands on afther log in is the Inventory page. Using the navigation bar at the bottom of the screen you can naviagte to and from the Inventory page, My list page and the Explore page.
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/1c096932-76e2-4f59-b8d0-d1b59e5bbf14)
+
+## Inevtory Page
+
+## My List Page
+On my list page you can see what list you have. The Favorites list is a list that is created when you first creates an accont.
+To add a new list you can presse the + button on the top right of the screen. This wil take you to the add list page, where you can writ in the name you want for the list than click on create list to create it.
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/08c20de7-1383-47f1-886c-1a8936a195fe)
+
+When you click on a list it will take you to that list here you can see the stocks you have in that list. You can also click on the stock to go to the stock detail page, wher you can se details on the stock. To remove a stock from the page you can just dra
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/7c5f3a70-c01a-427f-bafb-83577f0c7087)
