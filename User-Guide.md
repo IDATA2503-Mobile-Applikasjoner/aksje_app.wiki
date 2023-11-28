@@ -29,6 +29,7 @@ Afther you have created a new account, it shows you the information pages of wha
 
 ## Main Page
 The main page is where you can use the navigation bar to navigate the app. The first page it lands on afther log in is the Inventory page. Using the navigation bar at the bottom of the screen you can naviagte to and from the Inventory page, My list page and the Explore page.
+
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/1c096932-76e2-4f59-b8d0-d1b59e5bbf14)
 
 ## Inevtory Page
@@ -41,4 +42,5 @@ To add a new list you can presse the + button on the top right of the screen. Th
 
 When you click on a list it will take you to that list here you can see the stocks you have in that list. You can also click on the stock to go to the stock detail page, wher you can se details on the stock. To remove a stock from the page you can just draw the stock to a side. This will delete the stock form the list.
 
-![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/7c5f3a70-c01a-427f-bafb-83577f0c7087)
+You can also click the the three dots in the top right corner to get more functions. Here you can change list name or delete the list.
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/a46de15c-619e-4bc7-90a4-c76e5b873843)
