@@ -1,6 +1,6 @@
 # Guide for how the app works.
 
-# Log In
+## Log In
 First you come to the login page
 
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/daf50280-0c1a-4eaa-94ce-0ae4f2cfa6e4)
