@@ -169,7 +169,6 @@
 | Locate bugs, user feeback | Sander Knutsen | 23.11.2023 |
 | Locagte bugs, user feedback | Sebastian Nilsen | 23.11.2023 |
 
-### Issueboard
 
 ## Sprint 7
 
@@ -194,4 +193,9 @@
 | Candlestick graph, documentation | Sebastian Nilsen | 30.11.2023 |
 
 ### Issueboard
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/8a3e183f-af4f-45ad-9acc-313813dbfce4)
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/101704813/1a6d3a43-0349-4dfc-b3d9-63b0873e318f)
+
+
 
