@@ -57,10 +57,26 @@ You can also click the the three dots in the top right corner to get more functi
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/17e0d265-b32a-489a-89ce-95f2e9608427)
 
 ## Explore page
-On this page you get all the stock that is availble. To see al the stock you can drag down on the list. To update the page you can drag down on the page to update it. You can also search for a stock, using the search field.
+On this page you get all the stock that is availble. To see al the stock you can drag down on the list. To update the page you can drag down on the page to update it. You can also search for a stock, using the search field. Click on one of the stocks will take you to the stock detail page.
 You can also sort the stocks by Highest Price, Lowest Price, Biggest Earner and Biggest Loser. To do this you can click on the list symbol on the top right of the screen. Here you will get a list of what you can sort it by. Click on what you want to sort it by.
 
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/42872e7c-d01c-4c13-8ccf-0513ee952afb)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/f9372aba-af71-444b-a0f3-12f5253c81de)
+
+## Stock detail page
+On this page you can see the details of a stock. The graf shows the development of the stock. You can also see the current price and the procentage it have change.
+You can also by and sell stock. You can only buy the stock once. If you dont own the stock the you cant sell it.
+You can also adde the stock to a list. You do this by clicking the 3 dots on the top right corner. Here you get the option to choose add to list. When you click on that, a list of your list shows and you can click on the list name of what list you want to add the stock to.
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/f0287e71-c032-4703-a87e-49abff05fd58)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/a0d7a177-6454-4e13-8768-efa00e274f79)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/e5055fc3-e6ec-4020-8263-b25da978a0e8)
+
+
+
 
 
 
