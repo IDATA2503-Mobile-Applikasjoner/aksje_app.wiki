@@ -110,10 +110,10 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-| User owns stocks, stock cards. | Håvard Hetland Vestbø | 09.11.2023 |
+| Owned stock cards. Sort stocks | Håvard Hetland Vestbø | 09.11.2023 |
 | Add stock to list. | Ole Kristian Dvergsdal | 09.11.2023 |
 | Buy and sell stock. | Sander Knutsen | 09.11.2023 |
-| Filter stocks by high/low value, biggest earner, biggest loss | Sebastian Nilsen | 09.11.2023 |
+| Better search functionality | Sebastian Nilsen | 09.11.2023 |
 
 ### Issueboard
 
@@ -188,10 +188,10 @@
 
 | Action item | Person responsible | Due date |
 |--------------|-------------------|----------|
-| Fix design: overflow, dark mode, esthetics; documentation | Håvard Hetland Vestbø | 23.11.2023 |
-| Fix and improve existing functionality | Ole Kristian Dvergsdal | 23.11.2023 |
-| Improve chart graph, documentation | Sander Knutsen | 23.11.2023 |
-| Candlestick graph, documentation | Sebastian Nilsen | 23.11.2023 |
+| Fix design: overflow, dark mode, esthetics; documentation | Håvard Hetland Vestbø | 30.11.2023 |
+| Fix and improve existing functionality | Ole Kristian Dvergsdal | 30.11.2023 |
+| Improve chart graph, documentation | Sander Knutsen | 30.11.2023 |
+| Candlestick graph, documentation | Sebastian Nilsen | 30.11.2023 |
 
 ### Issueboard
 
