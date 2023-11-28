@@ -33,6 +33,12 @@ The main page is where you can use the navigation bar to navigate the app. The f
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/1c096932-76e2-4f59-b8d0-d1b59e5bbf14)
 
 ## Inevtory Page
+On this page you can see the user development and what stocks the user owns. You have the total price of what you won and the procenteg of the user development. There is also a graf showing the development.
+Under the graf you have the stock the user owns. You can slide to left or right to see all the stock the user owns. The user can also click on one of the stock to go to stock detail page, to see the stock.
+To log out the user can click on the person icon on the top right corner of the screen
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/fdfb6318-3d18-4b64-93ad-17be16295ce0)
+
 
 ## My List Page
 On my list page you can see what list you have. The Favorites list is a list that is created when you first creates an accont.
