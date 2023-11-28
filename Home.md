@@ -17,16 +17,7 @@ Welcome to the official wiki of Investmate, a stock app crafted for the course I
    - [Meeting 5: Design and Server Setup](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-5)
    - [Meeting 6: Bug Fixes and User Tests](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-6)
    - [Meeting 7: Finalization and Documentation](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-7)
-3. **[Sprints](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprints)** - 
-Understood, here are succinct descriptions for both "Minutes of Meetings" and "Sprints":
-
-Minutes of Meetings
-Description:
-Explore detailed plans and strategies for each sprint, encapsulating agendas, decisions, and action items established during team meetings.
-
-Sprints
-Description:
-Delve into the execution and outcomes of each development sprint, reflecting the real-time progress, challenges, and achievements of the team
+3. **[Sprints](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprints)** - Delve into the execution and outcomes of each development sprint, reflecting the real-time progress, challenges, and achievements of the team
    - [Sprint 1: Initial Planning and Design](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-1)
    - [Sprint 2: API, Database, and Front-end Skeleton](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-2)
    - [Sprint 3: Connecting Back-end to Front-end](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-3)
