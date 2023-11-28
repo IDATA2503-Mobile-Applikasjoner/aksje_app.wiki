@@ -45,8 +45,8 @@ The app is a serious app, so it is used a seroius theme. It should be profession
 
 
 ## Border Rounding
-* Borders are used for buttons.
-* Border radius: 90.
+* Button rounding is set to 8
+* Card rounding is set to 8
 
 ## Shadows
 * No shadows are used.
