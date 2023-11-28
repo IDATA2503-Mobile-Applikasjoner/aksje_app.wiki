@@ -9,7 +9,22 @@ Welcome to the official wiki of Investmate, a stock app crafted for the course I
 
 ## Table of Contents
 1. **[Design Guidelines](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Design-Guidelines)** - Discover the aesthetic and functional principles that guided the design of Investmate.
-2. **[Sprints](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprints)** - A detailed look at our agile development process, sprint by sprint.
-3. **[UML Diagrams](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/UML-Diagrams)** - Understand the structure of our application through comprehensive UML diagrams.
-4. **[User Guide](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/User-Guide)** - A step-by-step guide to help users navigate and make the most of Investmate.
-5. **[Wireframes](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Wireframes)** - Early design sketches that laid the foundation for Investmate's user interface.
+2. [Minutes of Meetings](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Minutes-of-meeting)
+   - [Meeting 1: Initial Planning and Design](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-1)
+   - [Meeting 2: API, Database, and Front-end Skeleton](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-2)
+   - [Meeting 3: Connecting Back-end to Front-end](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-3)
+   - [Meeting 4: Implementing Fundamental Functions](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-4)
+   - [Meeting 5: Design and Server Setup](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-5)
+   - [Meeting 6: Bug Fixes and User Tests](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-6)
+   - [Meeting 7: Finalization and Documentation](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-7)
+3. **[Sprints](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprints)**
+   - [Sprint 1: Initial Planning and Design](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-1)
+   - [Sprint 2: API, Database, and Front-end Skeleton](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-2)
+   - [Sprint 3: Connecting Back-end to Front-end](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-3)
+   - [Sprint 4: Implementing Fundamental Functions](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-4)
+   - [Sprint 5: Design and Server Setup](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-5)
+   - [Sprint 6: Bug Fixes and User Tests](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-6)
+   - [Sprint 7: Finalization and Documentation](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Sprint-7)
+4. **[UML Diagrams](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/UML-Diagrams)** - Understand the structure of our application through comprehensive UML diagrams.
+5. **[User Guide](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/User-Guide)** - A step-by-step guide to help users navigate and make the most of Investmate.
+6. **[Wireframes](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Wireframes)** - Early design sketches that
