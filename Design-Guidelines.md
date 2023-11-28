@@ -1,54 +1,34 @@
-# Design Guidelines
+# Design Guidelines for Investmate
 
 ## Theme
-The app is a serious app, so it is used a seroius theme. It should be professional considering the app is used to buy and sell stocks. 
+- **Professionalism:** As a platform for trading simulated stocks, Investmate adopts a serious and professional theme. The design reflects the gravity and sophistication typical of financial applications.
 
 ## Hierarchy
+- **Clarity and Focus:** The visual hierarchy should prioritize key information like stock prices and changes. The interface should guide the user's eye to the most important data effortlessly.
+- **Consistency:** Maintain consistent design elements across different screens to aid user familiarity and navigation.
 
 ## Layout
-* Navigation bar at the botom of the app to navigate between pages.
-  - Inventory
-  - My lists
-  - Explore
+- **Bottom Navigation Bar:** Includes sections for Inventory, My Lists, and Explore, facilitating easy and intuitive navigation across the app.
+- **Intuitive Access:** Design each page with user convenience in mind, ensuring that important features are easily accessible.
 
-
-
-## Fonts and typography
-* Main Font: Google font roboto
-* Font Title size: 30.
-* Font bodyLarge size: 20
-* Font bodyMedium size: 16
-* Font bodySmall: 12
-* Font weight: Normal
+## Fonts and Typography
+- **Primary Font:** Google's Roboto – known for its readability and modern aesthetic.
+- **Title Size:** 30 – for clear, prominent headings.
+- **Body Text Sizes:** Large (20), Medium (16), Small (12) – catering to various content types.
+- **Font Weight:** Normal – for readability and professional appearance.
 
 ## Colors
-
-* kColorScheme (Light mode)
-  - RGB: 255, 255, 255, 255
-  - userMatirial3 is turned false.
-
-* kDarkColorScheme (Dark mode) 
-  - RGB (255, 0, 0, 0)
-  - userMatirial3 is turned false.
-
-* Buttons
-  - Main buttons: RGB 255, 79, 117, 205 (Light blue)
-  - Secondary buttons: Gray
-  - Buy Button: RGB 255, 79, 117, 205 (Light blue)
-  - Sell Button: RGB 255, 185, 56, 47 (Red)
-
-* Outher
-  - Warning: Red
-  - Info: Green
-  - Positive numbers: Green
-  - Negativ numbers: RGB 255, 185, 56, 47 (Red)
-
+- **Light Mode (kColorScheme):** A white background (RGB: 255, 255, 255, 255) for a clean and uncluttered look.
+- **Dark Mode (kDarkColorScheme):** A black background (RGB: 255, 0, 0, 0) for reduced eye strain in low-light conditions.
+- **Button Colors:** Main Buttons (Light blue, RGB: 255, 79, 117, 205), Secondary Buttons (Gray), Buy (Light blue), Sell (Red, RGB: 255, 185, 56, 47).
+- **Other Colors:** Warning (Red), Informational (Green), Positive Numbers (Green), Negative Numbers (Red).
 
 ## Border Rounding
-* Button rounding is set to 8
-* Card rounding is set to 8
+- **Standardized Rounding:** 8px for buttons and cards, offering a modern and friendly appearance.
 
 ## Shadows
-* No shadows are used.
+- **Absence of Shadows:** To maintain a flat and clean design, shadows are not used in the app’s interface.
 
 ## Icons and Images
+- **Style:** Icons should be minimalistic and easily recognizable, complementing the app's professional theme.
+- **Purposeful Use:** Images and icons are used to enhance user understanding and navigation, not merely for decoration.
