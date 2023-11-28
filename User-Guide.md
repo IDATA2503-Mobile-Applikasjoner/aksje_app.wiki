@@ -21,3 +21,6 @@ You also need to use a password that is 8 digits, one in CAP and one number.
 Afther you have created a new account, it shows you the information pages of what you can do on this app. You can skip it by pressing at the skip button at the left side. On the right side you can press the next button until you come to log in button. Click on this button will take you to the login page. Now you can log in.
 
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/54a1aca4-a011-49a7-a47e-8fd7cd758221)
+
+## Main Page
+The main page is where you can use the navigation bar to navigate the app. The first page it lands on afther log in is the Inventory page. Using the navigation bar at the bottom of the screen you can naviagte to and from the Inventory page, My list page and the Explore page.
