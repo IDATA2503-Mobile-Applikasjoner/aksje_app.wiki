@@ -43,4 +43,13 @@ To add a new list you can presse the + button on the top right of the screen. Th
 When you click on a list it will take you to that list here you can see the stocks you have in that list. You can also click on the stock to go to the stock detail page, wher you can se details on the stock. To remove a stock from the page you can just draw the stock to a side. This will delete the stock form the list.
 
 You can also click the the three dots in the top right corner to get more functions. Here you can change list name or delete the list.
-![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/a46de15c-619e-4bc7-90a4-c76e5b873843)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/c560afd5-9ed1-4fac-b05e-a6f04a3885f5)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/e3160594-fb90-4c3d-adf7-833712d7e8f3)
+
+![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/17e0d265-b32a-489a-89ce-95f2e9608427)
+
+
+
+
