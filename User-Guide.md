@@ -36,7 +36,9 @@ The main page is where you can use the navigation bar to navigate the app. The f
 ## My List Page
 On my list page you can see what list you have. The Favorites list is a list that is created when you first creates an accont.
 To add a new list you can presse the + button on the top right of the screen. This wil take you to the add list page, where you can writ in the name you want for the list than click on create list to create it.
+
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/08c20de7-1383-47f1-886c-1a8936a195fe)
 
-When you click on a list it will take you to that list here you can see the stocks you have in that list. You can also click on the stock to go to the stock detail page, wher you can se details on the stock. To remove a stock from the page you can just dra
+When you click on a list it will take you to that list here you can see the stocks you have in that list. You can also click on the stock to go to the stock detail page, wher you can se details on the stock. To remove a stock from the page you can just draw the stock to a side. This will delete the stock form the list.
+
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/7c5f3a70-c01a-427f-bafb-83577f0c7087)
