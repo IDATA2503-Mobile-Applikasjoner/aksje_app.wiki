@@ -9,7 +9,7 @@ Welcome to the official wiki of Investmate, a stock app crafted for the course I
 
 ## Table of Contents
 1. **[Design Guidelines](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Design-Guidelines)** - Discover the aesthetic and functional principles that guided the design of Investmate.
-2. [Minutes of Meetings](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Minutes-of-meeting)
+2. **[Minutes of Meetings](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Minutes-of-meeting)**
    - [Meeting 1: Initial Planning and Design](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-1)
    - [Meeting 2: API, Database, and Front-end Skeleton](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-2)
    - [Meeting 3: Connecting Back-end to Front-end](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/wiki/Meeting-3)
