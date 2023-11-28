@@ -42,7 +42,7 @@ Scheduled for 19.10.2023 at 13:30.
 
 ### Discussions and Decisions
 - Confirmed successful setup of project for back-end and front-end development.
-- No challenges reported.
+- Challanges: Oslo Stock Exchange data is paid, we need to simulate data ourselves
 
 ### Action Items
 - Front-end skeleton: Håvard Hetland Vestbø, due by 26.10.2023.
@@ -158,6 +158,7 @@ Scheduled for 16.11.2023 at 13:00.
 
 ### Discussions and Decisions
 - Progress towards a complete and good application.
+- Challanges: The live activities feature requires a paid Apple developer account
 - Focus shifted to parallel work with other courses.
 
 ### Action Items
