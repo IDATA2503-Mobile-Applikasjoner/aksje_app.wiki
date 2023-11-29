@@ -17,7 +17,7 @@ Before using the app, please ensure the following:
 
 * **For instent view of graph a test user is created for you to use.
   - Email: test@test.com
-  - Password: TestUser123
+  - Password: Password123
 
 ## Log In
 
