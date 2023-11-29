@@ -10,9 +10,6 @@
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/aksje_app/assets/99326286/ff51b21a-8838-476d-84f7-b4541cea23bd)
 
 
-## Class diagram
-
-
 ## Domain diagram
 ![image](https://github.com/IDATA2503-Mobile-Applikasjoner/Aksjer/assets/99326286/a5be90d3-337f-48cc-bbb9-aff28eb05753)
 
