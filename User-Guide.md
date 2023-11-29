@@ -15,6 +15,10 @@ Before using the app, please ensure the following:
 
 * **Development Graph Delay:** The development graph on the inventory page may not immediately reflect changes for a new user. Data updates occur every 10 minutes, so please be patient.
 
+* **For instent view of graph a test user is created for you to use.
+  - Email: test@test.com
+  - Password: TestUser123
+
 ## Log In
 
 1. Access the login page.
